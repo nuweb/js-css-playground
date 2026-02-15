@@ -20,7 +20,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer className={styles['footer']}>
-        <small>CSS Playground</small>
+        <small>Welcome js-css-playground</small>
       </footer>
     </div>
   );

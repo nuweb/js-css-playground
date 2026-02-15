@@ -6,7 +6,7 @@ import { nxCopyAssetsPlugin } from '@nx/vite/plugins/nx-copy-assets.plugin';
 
 export default defineConfig(() => ({
   root: import.meta.dirname,
-  cacheDir: './node_modules/.vite/css-playground',
+  cacheDir: './node_modules/.vite/js-css-playground',
   server: {
     port: 4200,
     host: 'localhost',
@@ -21,7 +21,7 @@ export default defineConfig(() => ({
   //   plugins: () => [ nxViteTsPaths() ],
   // },
   build: {
-    outDir: './dist/css-playground',
+    outDir: './dist/js-css-playground',
     emptyOutDir: true,
     reportCompressedSize: true,
     commonjsOptions: {

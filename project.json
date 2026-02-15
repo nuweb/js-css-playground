@@ -1,10 +1,10 @@
 {
-  "name": "css-playground",
+  "name": "js-css-playground",
   "$schema": "node_modules/nx/schemas/project-schema.json",
   "includedScripts": [],
   "sourceRoot": "./src",
   "projectType": "application",
   "tags": [],
-  "// targets": "to see all targets run: nx show project css-playground --web",
+  "// targets": "to see all targets run: nx show project js-css-playground --web",
   "targets": {}
 }

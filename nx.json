@@ -42,7 +42,7 @@
       }
     }
   ],
-  "defaultProject": "css-playground",
+  "defaultProject": "js-css-playground",
   "generators": {
     "@nx/react": {
       "application": {
