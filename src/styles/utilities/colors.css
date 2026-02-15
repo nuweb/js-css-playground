@@ -1,0 +1,12 @@
+.text-default { color: var(--color-text); }
+.text-muted { color: var(--color-text-muted); }
+.text-primary { color: var(--color-primary-dark); }
+.text-inverse { color: var(--color-white); }
+
+.bg-page { background-color: var(--color-bg); }
+.bg-surface { background-color: var(--color-surface); }
+.bg-primary { background-color: var(--color-primary); }
+.bg-primary-soft { background-color: var(--color-primary-soft); }
+
+.border-default { border-color: var(--color-border); }
+.border-primary { border-color: var(--color-primary); }

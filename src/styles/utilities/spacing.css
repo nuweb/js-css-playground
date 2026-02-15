@@ -1,0 +1,4 @@
+/* utilities/spacing.css */
+.mt-auto { margin-top: auto; }
+.mb-4 { margin-bottom: var(--space-4); }
+.p-4 { padding: var(--space-4); }

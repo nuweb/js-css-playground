@@ -1,0 +1,20 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 columns */
+    grid-template-rows: 1fr 1fr 1fr; /* 3 rows */
+    gap: 10px; /* gap between items */
+}
+
+.item {
+    padding: 0.5em;
+    background-color: #fb7185;
+    font-weight: 700;
+    color: var(--color-white);
+    border: 10px solid var(--color-primary-dark);
+}
+
+
+.item-1 {
+    grid-row: span 2;
+    grid-column: span 2;
+}
