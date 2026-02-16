@@ -6,14 +6,160 @@
     "header"
     "main"
     "footer";
-  grid-template-columns: 100%;
 }
+
 .header {
   grid-area: header;
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-background);
 }
+
 .main {
   grid-area: main;
+  padding: var(--space-4);
 }
+
 .footer {
   grid-area: footer;
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.topBar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+.menuButton,
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.menuButton:hover,
+.iconButton:hover {
+  background: var(--color-gray-100);
+}
+
+.menuButton:focus-visible,
+.iconButton:focus-visible,
+.navLink:focus-visible,
+.mobileNavLink:focus-visible,
+.logo:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.menuButton svg,
+.iconButton svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.logo {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+  justify-self: end;
+}
+
+.desktopNav {
+  display: none;
+}
+
+.navList,
+.mobileNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLink,
+.mobileNavLink {
+  display: inline-block;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  padding: 0.375rem 0;
+  margin: 0 0.5rem;
+}
+
+.navLink:hover,
+.mobileNavLink:hover {
+  color: var(--color-accent);
+}
+
+.navLinkActive {
+  color: var(--color-accent);
+  border-bottom: 1px solid var(--color-accent);
+}
+
+.mobileNav {
+  max-height: 0;
+  overflow: hidden;
+  border-top: 1px solid transparent;
+  transition: max-height 200ms ease, border-color 200ms ease;
+}
+
+.mobileNavOpen {
+  max-height: 14rem;
+  border-top-color: var(--color-border);
+}
+
+.mobileNavList {
+  padding: var(--space-2) var(--space-4) var(--space-4);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.mobileNavLink {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .menuButton {
+    display: none;
+  }
+
+  .desktopNav {
+    display: block;
+    margin-left: auto; /* Push the desktop nav to the right */
+  }
+
+  .navList {
+    display: flex;
+    gap: var(--space-2);
+  }
+
+  .actions {
+    margin-left: auto;
+  }
+
+  .mobileNav {
+    display: none;
+  }
+
+  .main {
+    padding: var(--space-6);
+  }
 }
